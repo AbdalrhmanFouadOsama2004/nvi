@@ -1,0 +1,47 @@
+[CROPS] Wheat is a staple cereal grain grown worldwide. It requires well-drained loamy soil, moderate temperatures (15-20°C), and 50-75 cm annual rainfall. Common varieties include durum and bread wheat. Harvesting occurs in late summer.
+
+[CROPS] Rice is a primary food crop for over half the world's population. It grows best in clay soil with standing water, requires 20-30°C temperature, and high humidity. Main types: indica and japonica. Requires 3-6 months to mature.
+
+[CROPS] Corn (Maize) is a versatile cereal grain used for food, feed, and fuel. Needs deep, fertile soil, full sun, and 18-27°C temperature. Plant in spring for fall harvest. Different types include sweet corn, field corn, and popcorn.
+
+[CROPS] Soybean is a protein-rich legume important for oil and feed. Requires warm summers, well-drained soil, and consistent moisture. Fixes nitrogen in soil, making it excellent for crop rotation.
+
+[VEGETABLES] Tomatoes are warm-season fruits grown as vegetables. Need full sun, well-drained soil, regular watering. Prone to blight and hornworms. Determinate types grow bushy, indeterminate types vine and need support.
+
+[VEGETABLES] Potatoes are cool-season tubers. Require loose, acidic soil, consistent moisture. Avoid overwatering to prevent rot. Plant certified seed potatoes. Harvest when plants flower and foliage yellows.
+
+[VEGETABLES] Onions are biennial bulbs grown as annuals. Need full sun, well-drained soil, and consistent moisture. Harvest when tops fall over. Cure in warm, dry area before storage.
+
+[VEGETABLES] Carrots are root vegetables preferring deep, sandy soil. Require consistent moisture for tender roots. Thin seedlings to prevent crowding. Harvest when shoulders reach 1/2 inch diameter.
+
+[FRUITS] Apples are deciduous trees requiring winter chilling. Need well-drained soil, full sun, and cross-pollination. Harvest in late summer/fall. Different varieties for eating fresh, cooking, or cider.
+
+[FRUITS] Citrus fruits (oranges, lemons) are subtropical evergreens. Require frost protection, well-drained soil, regular water. Grafting common. Fruit takes 6-12 months to mature depending on variety.
+
+[FRUITS] Grapes are woody vines for fresh eating or wine. Need trellising, full sun, well-drained soil. Prune annually for production. Different varieties for table grapes, raisins, and wine.
+
+[DISEASES] Powdery mildew appears as white powdery spots on leaves. Affects many crops. Control with sulfur, neem oil, resistant varieties, good air circulation. Common on cucurbits, grapes, and ornamentals.
+
+[DISEASES] Late blight (Phytophthora) causes dark lesions on leaves and fruit of tomatoes/potatoes. Manage with fungicides, crop rotation, resistant varieties. Caused Irish potato famine.
+
+[DISEASES] Fusarium wilt causes yellowing and wilting. Soil-borne fungus. Use resistant varieties, crop rotation, solarization. Common in tomatoes, bananas, and legumes.
+
+[DISEASES] Rust appears as orange-brown pustules on leaves. Common in grains and beans. Control with fungicides, resistant varieties, proper spacing. Spreads quickly in humid conditions.
+
+[PESTS] Aphids are small soft-bodied insects that suck plant sap. Control with insecticidal soap, neem oil, ladybugs, strong water spray. They excrete honeydew causing sooty mold.
+
+[PESTS] Whiteflies are tiny white insects that feed on undersides of leaves. Use yellow sticky traps, insecticidal soap, reflective mulch. Common in greenhouses and warm climates.
+
+[PESTS] Spider mites cause stippling on leaves. Thrive in dry conditions. Control with miticides, predatory mites, increasing humidity. Look for fine webbing on plants.
+
+[SOIL] Organic matter improves soil structure, water retention, and nutrient availability. Add compost, manure, cover crops. Aim for 5% organic matter in topsoil.
+
+[SOIL] Cover crops (clover, rye, vetch) prevent erosion, add nitrogen, suppress weeds. Plant in fall, incorporate in spring. Also called green manure.
+
+[SOIL] Crop rotation prevents disease buildup and nutrient depletion. Rotate between plant families. Follow heavy feeders (corn, tomatoes) with light feeders (beans, root crops).
+
+[IRRIGATION] Drip irrigation delivers water directly to plant roots. Saves 30-50% water compared to sprinklers. Reduces disease by keeping foliage dry. Ideal for row crops and orchards.
+
+[IRRIGATION] Sprinkler systems simulate rainfall. Good for uniform coverage but can promote disease. Best used in morning so foliage dries. Effective for lawns and field crops.
+
+[IRRIGATION] Soil moisture sensors automate irrigation based on actual need. Prevents over and under watering. Connects to controllers. Different types: tensiometers, capacitance sensors.
